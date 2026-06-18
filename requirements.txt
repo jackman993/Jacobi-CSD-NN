@@ -1,0 +1,6 @@
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+
+# ANDES 驗證測試（可選）
+# andes>=2.0
