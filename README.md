@@ -171,7 +171,11 @@ ANDES 時域軌跡需 PCA 降維至 6 維（與 CSD-EWS 一致）：
 - [CSD-Grid-Dual-Engine](https://github.com/chihsingwu/CSD-Grid-Dual-Engine) — 雙引擎 CSD 參考套件
 - [ANDES](https://github.com/CURENT/andes) — 電力系統動態仿真
 - [TaiScience](https://taiscience.org) — CSD-EWS 極點 / 阻尼比教學
-
+<img width="1440" height="1040" alt="image" src="https://github.com/user-attachments/assets/bb8348cc-fc40-47c5-b082-854d53a0437d" />  
+Fig 5: FLSD-Net engine and Jacobian-CSD-NN. This System monitoring applied to a Kundur two-area 
+power grid. Engine A (Jacobian damping ratio, PyTorch) and Engine B 
+(low-frequency power ratio + spectral entropy, JAX) provide complementary 
+early-warning signals before fault propagation across transmission buses.
 ---
 
 ## 授權
